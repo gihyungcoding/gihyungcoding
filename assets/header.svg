@@ -52,7 +52,7 @@
     <!-- 왼쪽: 이름과 소개 -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
       <text x="72" y="92" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#7d8590">~/gihyungcoding <tspan fill="#3fb950">$</tspan> whoami</text>
-      <text x="70" y="158" font-size="64" font-weight="800" letter-spacing="-2" fill="url(#name)">Bruce</text>
+      <text x="70" y="158" font-size="64" font-weight="800" letter-spacing="-2" fill="url(#name)">Gihyung Lee</text>
       <text x="72" y="198" font-size="22" font-weight="500" fill="#c9d1d9">Backend Engineer · 9 years</text>
       <g font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">
         <rect x="72" y="224" width="148" height="28" rx="14" fill="#1f6feb" fill-opacity="0.15" stroke="#1f6feb" stroke-opacity="0.5"/>
