@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#30363d"/>
+    </pattern>
+    <radialGradient id="glow1" cx="85%" cy="15%" r="55%">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="5%" cy="100%" r="45%">
+      <stop offset="0" stop-color="#8957e5" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9ecbff"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#0d1117" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="#0d1117"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#fade)"/>
+    <rect width="1200" height="300" fill="url(#glow1)"/>
+    <rect width="1200" height="300" fill="url(#glow2)"/>
+
+    <!-- 오른쪽: 일반적인 백엔드 시스템 흐름 -->
+    <g stroke="#388bfd" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+      <path d="M780 150 L 860 150"/>
+      <path d="M920 150 C 970 150, 970 80, 1020 80"/>
+      <path d="M920 150 L 1020 150"/>
+      <path d="M920 150 C 970 150, 970 220, 1020 220"/>
+    </g>
+    <g font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">
+      <rect x="660" y="132" width="120" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
+      <text x="720" y="155" fill="#c9d1d9" text-anchor="middle">client</text>
+      <rect x="860" y="128" width="60" height="44" rx="12" fill="#1f6feb" fill-opacity="0.25" stroke="#388bfd"/>
+      <text x="890" y="155" fill="#ffffff" text-anchor="middle">api</text>
+      <rect x="1020" y="62" width="120" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
+      <text x="1080" y="85" fill="#ff7b72" text-anchor="middle">cache</text>
+      <rect x="1020" y="132" width="120" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
+      <text x="1080" y="155" fill="#d2a8ff" text-anchor="middle">queue</text>
+      <rect x="1020" y="202" width="120" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
+      <text x="1080" y="225" fill="#7ee787" text-anchor="middle">database</text>
+    </g>
+
+    <!-- 왼쪽: 이름과 소개 -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="72" y="92" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#7d8590">~/gihyungcoding <tspan fill="#3fb950">$</tspan> whoami</text>
+      <text x="70" y="158" font-size="64" font-weight="800" letter-spacing="-2" fill="url(#name)">Bruce</text>
+      <text x="72" y="198" font-size="22" font-weight="500" fill="#c9d1d9">Backend Engineer · 9 years</text>
+      <g font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">
+        <rect x="72" y="224" width="148" height="28" rx="14" fill="#1f6feb" fill-opacity="0.15" stroke="#1f6feb" stroke-opacity="0.5"/>
+        <text x="146" y="243" fill="#79c0ff" text-anchor="middle">event-driven</text>
+        <rect x="230" y="224" width="148" height="28" rx="14" fill="#8957e5" fill-opacity="0.15" stroke="#8957e5" stroke-opacity="0.5"/>
+        <text x="304" y="243" fill="#d2a8ff" text-anchor="middle">performance</text>
+        <rect x="388" y="224" width="148" height="28" rx="14" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.5"/>
+        <text x="462" y="243" fill="#7ee787" text-anchor="middle">observability</text>
+      </g>
+    </g>
+  </g>
+</svg>
